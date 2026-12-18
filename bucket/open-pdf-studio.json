@@ -1,12 +1,12 @@
 {
-    "version": "2026.51.4",
+    "version": "2026.51.7",
     "description": "Free, open-source PDF editor and annotator",
     "homepage": "https://github.com/OpenAEC-Foundation/open-pdf-studio",
     "license": "LGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.51.4/Open.PDF.Studio_2026.51.4_x64-setup.exe",
-            "hash": "08dcabc87cb5f868836c546fd2e3d1c7d53f9ae8139727070b2c5ea8f4e3855a"
+            "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.51.7/Open.PDF.Studio_2026.51.7_x64-setup.exe",
+            "hash": "23cbb50adfa63780d49478da4306bb7c4a01010f0996b73a63023b4c83420a1e"
         }
     },
     "installer": {
